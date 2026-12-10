@@ -753,6 +753,61 @@ section {
     font-style: normal;
 }
 
+.invitation-hosts {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    max-width: 620px;
+    margin: 26px auto 0;
+    padding: 24px 28px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, rgba(244, 228, 188, 0.5), rgba(255, 255, 255, 0.6));
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: blur(16px);
+    text-align: center;
+}
+
+.hosts-label {
+    color: var(--gold-dark);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    margin-bottom: 4px;
+}
+
+.host-name {
+    font-family: 'Playfair Display', 'Noto Serif Ethiopic', serif;
+    font-size: clamp(1.05rem, 3vw, 1.3rem);
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--gold-dark), var(--gold), var(--gold-dark));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.hosts-divider {
+    display: block;
+    width: 46px;
+    height: 1px;
+    margin: 4px 0;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    position: relative;
+}
+
+.hosts-divider::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    transform: translate(-50%, -50%) rotate(45deg);
+    background: var(--gold);
+}
+
 /* Countdown */
 .countdown-section {
     max-width: calc(1180px - 40px);
