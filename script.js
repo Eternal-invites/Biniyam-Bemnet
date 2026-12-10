@@ -374,10 +374,8 @@
             const payload = {
                 id: createId(),
                 name: cleanText(formData.get('name')),
-                phone: cleanText(formData.get('phone')),
                 attending: cleanText(formData.get('attending')),
                 guests: cleanText(formData.get('guests')) || '1',
-                message: cleanText(formData.get('message')),
                 submittedAt: new Date().toISOString()
             };
 
