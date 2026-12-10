@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="የቢንያም እና በእምነት የጋብቻ ግብዣ - እሑድ ጥር 9 2019 ዓ.ም">
+    <meta property="og:title" content="ቢንያም እና በእምነት | የጋብቻ ግብዣ">
+    <meta property="og:description" content="እሑድ ጥር 9 2019 ዓ.ም በሚደረገው የጋብቻ ስነ ስርዓታችን ላይ እንዲገኙ በአክብሮት ጋብዘነዎታል።">
+    <meta property="og:image" content="download (13).jfif">
+    <title>ቢንያም እና በእምነት | የጋብቻ ግብዣ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=Noto+Serif+Ethiopic:wght@400;600;700&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Noto+Sans+Ethiopic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="background-music" src="converted_audio.mp3" preload="auto" loop></audio>
+    <button id="music-toggle" class="music-toggle hidden" type="button" aria-label="ሙዚቃ አጫዋች" aria-pressed="true">
+        <span class="music-icon">♪</span>
+        <span class="music-wave" aria-hidden="true"></span>
+    </button>
+
+    <!-- Envelope Opening Animation -->
+    <div id="envelope-container" class="envelope-container">
+        <div class="envelope-glow" aria-hidden="true"></div>
+        <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="envelope-flap" id="envelope-flap"></div>
+            <div class="envelope-liner" aria-hidden="true"></div>
+            <div class="invitation-card" id="invitation-card">
+                <div class="card-photo-wrap">
+                    <img src="download (13).jfif" alt="ቢንያም እና በእምነት" class="card-photo">
+                </div>
+                <div class="card-content">
+                    <p class="card-eyebrow">የጋብቻ ግብዣ</p>
+                    <h2>ቢንያም <span>&</span> በእምነት</h2>
+                    <p class="card-date">እሑድ ጥር 9 2019 ዓ.ም</p>
+                    <button class="open-btn" id="open-btn" type="button">ግብዣውን ክፈት</button>
+                </div>
+            </div>
+        </div>
+        <p class="envelope-hint">ለመክፈት እዚህ ይንኩ</p>
+    </div>
+
+    <!-- Main Website -->
+    <div id="main-website" class="main-website hidden">
+        <nav class="site-nav" aria-label="የድረ ገጽ ማውጫ">
+            <a href="#program">ፕሮግራም</a>
+            <a href="#gallery">ፎቶዎች</a>
+            <a href="#rsvp">RSVP</a>
+            <a href="#wishes">ምኞት</a>
+            <a href="#location">ቦታ</a>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+            <div class="floating-ornaments" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="hero-content">
+                <p class="hero-eyebrow">እራት ግብዣ</p>
+                <h1 class="hero-title">ቢንያም <span>&</span> በእምነት</h1>
+                <p class="hero-subtitle">በአክብሮት ጋብዘነዎታል</p>
+                <div class="hero-date-card">
+                    <span>እሑድ</span>
+                    <strong>ጥር 9 2019 ዓ.ም</strong>
+                    <span>11:30</span>
+                </div>
+                <a class="hero-cta" href="#rsvp">መገኘትዎን ያረጋግጡ</a>
+            </div>
+            <a class="scroll-indicator" href="#verse" aria-label="ወደ ቀጣይ ክፍል ሂድ">
+                <span></span>
+            </a>
+        </section>
+
+        <!-- Wedding Quote Section -->
+        <section class="quote-section" id="verse">
+            <div class="quote-container ornament-card">
+                <div class="quote-mark opening">“</div>
+                <p class="quote-text">ስለዚህ አንድ ሥጋ ናቸው እንጂ ወደ ፊት ኹለት አይደሉም። እግዚአብሔር ያጣመረውን እንግዲህ ሰው አይለየውም።</p>
+                <p class="quote-author">ማቴዎስ 19:6</p>
+                <div class="quote-mark closing">”</div>
+            </div>
+        </section>
+
+        <!-- Invitation Message -->
+        <section class="invitation-message-section">
+            <div class="section-heading">
+                <span class="section-kicker">የግብዣ መልእክት</span>
+                <h2 class="section-title">ውድ ቤተሰቦቻችን</h2>
+            </div>
+            <div class="invitation-message-card">
+                <p>የማክበር ሰላምታችንን እያቀረብን እሑድ ጥር 09 2019 ዓ.ም በሚደረገው የጋብቻ ስነ ስርዓታችን ላይ እንዲገኙ በአክብሮት ጋብዘነዎታል።</p>
+                <div class="couple-full-names">
+                    <span><small>ሙሽራ</small><strong>ቢንያም ይስማሸዋ</strong></span>
+                    <span><small>ሙሽሪት</small><strong>በእምነት በላይ</strong></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Timer -->
+        <section class="countdown-section">
+            <div class="section-heading">
+                <span class="section-kicker">ቆይታ</span>
+                <h2 class="section-title">ለልዩ ቀናችን የሚቀረው ጊዜ</h2>
+            </div>
+            <div class="countdown-container" role="timer" aria-live="polite">
+                <div class="countdown-card">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">ቀናት</div>
+                </div>
+                <div class="countdown-card">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">ሰዓታት</div>
+                </div>
+                <div class="countdown-card">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">ደቂቃዎች</div>
+                </div>
+                <div class="countdown-card">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">ሰከንዶች</div>
+                </div>
+            </div>
+            <p class="countdown-note" id="countdown-note">እሑድ ጥር 9 2019 ዓ.ም • 11:30 • 4ኪሎ ግራንድ አዲስ ሀል</p>
+        </section>
+
+        <!-- Wedding Details Section -->
+        <section class="details-section">
+            <div class="section-heading">
+                <span class="section-kicker">ዝርዝር</span>
+                <h2 class="section-title">የጋብቻው መረጃ</h2>
+            </div>
+            <div class="details-container">
+                <article class="detail-item">
+                    <div class="detail-icon">01</div>
+                    <div class="detail-info">
+                        <h3>ቀን</h3>
+                        <p>እሑድ ጥር 9 2019 ዓ.ም</p>
+                        <small>January 17, 2027</small>
+                    </div>
+                </article>
+                <article class="detail-item">
+                    <div class="detail-icon">02</div>
+                    <div class="detail-info">
+                        <h3>ሰዓት</h3>
+                        <p>11:30</p>
+                        <small>የአዲስ አበባ አካባቢ ሰዓት</small>
+                    </div>
+                </article>
+                <article class="detail-item">
+                    <div class="detail-icon">03</div>
+                    <div class="detail-info">
+                        <h3>ቦታ</h3>
+                        <p>4ኪሎ ግራንድ አዲስ ሀል</p>
+                        <small>Chilot Business Center, Addis Ababa</small>
+                    </div>
+                </article>
+                <article class="detail-item detail-item-link">
+                    <div class="detail-icon">04</div>
+                    <div class="detail-info">
+                        <h3>ካርታ</h3>
+                        <p><a href="https://maps.app.goo.gl/zABD9CSoWSE4bene7?g_st=ic" target="_blank" rel="noopener">በGoogle Maps ይክፈቱ</a></p>
+                        <small>አቅጣጫ ለማግኘት ይጫኑ</small>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Wedding Program -->
+        <section class="program-section" id="program">
+            <div class="section-heading">
+                <span class="section-kicker">የቀኑ ሂደት</span>
+                <h2 class="section-title">የጋብቻ ፕሮግራም</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <time>11:30</time>
+                    <div>
+                        <h3>የእንግዶች መቀበያ</h3>
+                        <p>እንግዶች በሰላም እየተቀበሉ በተመረጠ ቦታ እየተቀመጡ ይሆናል።</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <time>12:00</time>
+                    <div>
+                        <h3>የሙሽራ እና የሙሽሪት መግቢያ</h3>
+                        <p>የሙሽራው እና የሙሽሪቱ ልዩ መግቢያ።</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <time>12:30</time>
+                    <div>
+                        <h3>የጋብቻ ሥነ ስርዓት</h3>
+                        <p>ዋናው የጋብቻ ሥነ ስርዓት እና የቤተሰብ ምርቃት።</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <time>1:30</time>
+                    <div>
+                        <h3>የእራት ዝግጅት</h3>
+                        <p>ለእንግዶች የተዘጋጀ የእራት ግብዣ።</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <time>2:30</time>
+                    <div>
+                        <h3>የኬክ መቁረጫ</h3>
+                        <p>የጋብቻ ኬክ መቁረጫ እና የምስል ክፍል።</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <time>3:00</time>
+                    <div>
+                        <h3>ዘፈን፣ ጨዋታ እና ፎቶ</h3>
+                        <p>የዝግጅቱ ደስተኛ ክፍል እና ከእንግዶች ጋር የፎቶ ፕሮግራም።</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <time>4:30</time>
+                    <div>
+                        <h3>የፕሮግራም ማጠናቀቂያ</h3>
+                        <p>የምስጋና ቃል እና የዝግጅቱ መዝጊያ።</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Photo Carousel -->
+        <section class="gallery-section" id="gallery">
+            <div class="section-heading">
+                <span class="section-kicker">ትዝታዎች</span>
+                <h2 class="section-title">የፎቶ ካሮሴል</h2>
+                <p class="section-subtitle">ፎቶዎቹን በመንካት ወይም በአቅጣጫ ቁልፎች ማሰስ ይችላሉ።</p>
+            </div>
+            <div class="carousel-shell">
+                <button class="carousel-btn prev" id="carousel-prev" type="button" aria-label="ቀዳሚ ፎቶ">‹</button>
+                <div class="carousel-viewport" id="carousel-viewport">
+                    <div class="carousel-track" id="carousel-track"></div>
+                </div>
+                <button class="carousel-btn next" id="carousel-next" type="button" aria-label="ቀጣይ ፎቶ">›</button>
+            </div>
+            <div class="carousel-dots" id="carousel-dots" aria-label="የፎቶ ማውጫ"></div>
+        </section>
+
+        <!-- RSVP and Wishes -->
+        <section class="forms-section" id="rsvp">
+            <div class="section-heading">
+                <span class="section-kicker">አብረውን ይሁኑ</span>
+                <h2 class="section-title">RSVP እና የምኞት መልእክት</h2>
+            </div>
+            <div class="forms-grid">
+                <form class="rsvp-form glass-card" id="rsvp-form">
+                    <div class="form-heading">
+                        <span>RSVP</span>
+                        <h3>መገኘትዎን ያረጋግጡ</h3>
+                        <p>እባክዎ መገኘትዎን ከታች ባለው ቅጽ ያሳውቁን።</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">ሙሉ ስም *</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">ስልክ ቁጥር</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel">
+                    </div>
+                    <div class="form-group">
+                        <label>ይገኛሉ? *</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="attending" value="yes" required>
+                                <span class="radio-custom">አዎ፣ እገኛለሁ</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="attending" value="no" required>
+                                <span class="radio-custom">ይቅርታ፣ አልገኝም</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">የሚመጡ ሰዎች ብዛት</label>
+                        <select id="guests" name="guests">
+                            <option value="1">1 ሰው</option>
+                            <option value="2">2 ሰዎች</option>
+                            <option value="3">3 ሰዎች</option>
+                            <option value="4">4 ሰዎች</option>
+                            <option value="5+">5+ ሰዎች</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="rsvp-message">ተጨማሪ መልእክት</label>
+                        <textarea id="rsvp-message" name="message" rows="4" placeholder="ምግብ፣ ልጆች ወይም ሌላ ማብራሪያ..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">RSVP ላክ</button>
+                    <p class="form-status" id="rsvp-status" role="status" aria-live="polite"></p>
+                </form>
+
+                <div class="wishes-column" id="wishes">
+                    <form class="wish-form glass-card" id="wish-form">
+                        <div class="form-heading">
+                            <span>ምኞት</span>
+                            <h3>ለቢንያም እና በእምነት ምኞትዎን ይጻፉ</h3>
+                            <p>መልእክትዎ በዚህ ገጽ ላይ ይታያል።</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="wish-name">ስም *</label>
+                            <input type="text" id="wish-name" name="wishName" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="wish-message">የምኞት መልእክት *</label>
+                            <textarea id="wish-message" name="wishMessage" rows="5" maxlength="500" required placeholder="መልካም ምኞትዎን እዚህ ይጻፉ..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">ምኞት ላክ</button>
+                        <p class="form-status" id="wish-status" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <div class="wishes-wall glass-card">
+                        <div class="wishes-wall-header">
+                            <h3>የእንግዶች ምኞቶች</h3>
+                            <button type="button" class="refresh-wishes" id="refresh-wishes">አድስ</button>
+                        </div>
+                        <div class="wishes-list" id="wishes-list" aria-live="polite">
+                            <div class="empty-wishes">ገና ምንም ምኞት አልተጻፈም። የመጀመሪያው ይሁኑ!</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location -->
+        <section class="location-section" id="location">
+            <div class="section-heading">
+                <span class="section-kicker">ቦታ</span>
+                <h2 class="section-title">4ኪሎ ግራንድ አዲስ ሀል</h2>
+                <p class="section-subtitle">Chilot Business Center &amp; Car Parking, Addis Ababa</p>
+            </div>
+            <div class="location-grid">
+                <div class="map-frame glass-card">
+                    <iframe title="4ኪሎ ግራንድ አዲስ ሀል ካርታ" src="https://maps.google.com/maps?q=2QH5%2BJXP+Chilot+Business+Center+%26+Car+Parking,+Addis+Ababa&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <h2>እናመሰግናለን</h2>
+                <p class="footer-message">በጋብቻችን ቀን ከእኛ ጋር ለመሆን ጊዜያችሁን ስለሰጣችሁን፣ ስለ ፍቅራችሁ፣ ስለ ጸሎታችሁ እና ስለ መልካም ምኞታችሁ ከልብ እናመሰግናለን። እግዚአብሔር ይባርካችሁ።</p>
+                <div class="footer-divider" aria-hidden="true"></div>
+                <p class="footer-names">ቢንያም ይስማሸዋ እና በእምነት በላይ</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="የፎቶ እይታ">
+        <button class="close-lightbox" type="button" aria-label="ዝጋ">×</button>
+        <button class="lightbox-nav lightbox-prev" type="button" aria-label="ቀዳሚ ፎቶ">‹</button>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="የቢንያም እና በእምነት ፎቶ">
+        </div>
+        <button class="lightbox-nav lightbox-next" type="button" aria-label="ቀጣይ ፎቶ">›</button>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
